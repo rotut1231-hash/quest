@@ -170,13 +170,6 @@
     background: linear-gradient(90deg, #ff8fb3, #ff9ec9, #ffb86b);
   }
   .big-btn:hover { box-shadow: 0 8px 25px rgba(255, 120, 160, 0.5); }
-  .skip-btn {
-    background: rgba(255, 240, 250, 0.1);
-    color: #c9a8bb;
-    font-size: 0.85em;
-    margin-top: 15px;
-  }
-  .skip-btn:hover { background: rgba(255, 240, 250, 0.2); box-shadow: none; color: #f5dce8; }
   .back-btn {
     background: rgba(255, 240, 250, 0.15);
     color: #f5dce8;
@@ -301,7 +294,6 @@
     <button onclick="goToPage3()">Далее</button>
   </div>
   <button class="btn-secondary hidden" id="restartGame" onclick="startGame()">Начать заново</button>
-  <button class="skip-btn" onclick="skipGame()">Пропустить игру (временно)</button>
 </div>
 
 <div class="card hidden" id="page3">
@@ -810,11 +802,6 @@ function flipCard(cell) {
       }, 800);
     }
   }
-}
-
-function skipGame() {
-  document.getElementById('page2').classList.add('hidden');
-  document.getElementById('page3').classList.remove('hidden');
 }
 
 function goToPage3() {
